@@ -2,7 +2,7 @@
 <search>
   <entry>
     <title>Hello git</title>
-    <url>/blog/2022/09/28/Git/hello-git/</url>
+    <url>/2022/09/28/Git/hello-git/</url>
     <content><![CDATA[<h2 id="git起步"><a href="#git起步" class="headerlink" title="git起步"></a>git起步</h2><h5 id="…在命令行上创建新的存储库"><a href="#…在命令行上创建新的存储库" class="headerlink" title="…在命令行上创建新的存储库"></a>…在命令行上创建新的存储库</h5><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;# article-img&quot;</span> &gt;&gt; README.md</span><br><span class="line">git init</span><br><span class="line">git add README.md</span><br><span class="line">git commit -m <span class="string">&quot;first commit&quot;</span></span><br><span class="line">git branch -M main</span><br><span class="line">git remote add origin git@github.com:jiangwen5945/article-img.git</span><br><span class="line">git push -u origin main</span><br></pre></td></tr></table></figure></div>
 
 <h5 id="…从命令行推送现有存储库"><a href="#…从命令行推送现有存储库" class="headerlink" title="…从命令行推送现有存储库"></a>…从命令行推送现有存储库</h5><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="code"><pre><span class="line">git remote add origin git@github.com:jiangwen5945/article-img.git</span><br><span class="line">git branch -M main</span><br><span class="line">git push -u origin main</span><br></pre></td></tr></table></figure></div>]]></content>
@@ -15,7 +15,7 @@
   </entry>
   <entry>
     <title>块级格式化上下文(BFC)</title>
-    <url>/blog/2020/02/28/CSS/BFC%E8%AF%A6%E8%A7%A3/</url>
+    <url>/2020/02/28/CSS/BFC%E8%AF%A6%E8%A7%A3/</url>
     <content><![CDATA[<h2 id="BFC是什么？"><a href="#BFC是什么？" class="headerlink" title="BFC是什么？"></a>BFC是什么？</h2><blockquote>
 <p>块级格式化上下文（Block Formatting Context，BFC）是一个独立的渲染区域，只有Block-level box参与。</p>
 </blockquote>
@@ -94,7 +94,7 @@
   </entry>
   <entry>
     <title>CSS 常用效果</title>
-    <url>/blog/2020/02/28/CSS/CSS%20%E5%B8%B8%E7%94%A8%E6%95%88%E6%9E%9C/</url>
+    <url>/2020/02/28/CSS/CSS%20%E5%B8%B8%E7%94%A8%E6%95%88%E6%9E%9C/</url>
     <content><![CDATA[<ul>
 <li><p><a class="link"   href="https://codepen.io/jiangwen5945/pen/EBEree" >制造模糊文本<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
 <div class="code-container" data-rel="Css"><figure class="iseeu highlight css"><table><tr><td class="code"><pre><span class="line"><span class="selector-class">.blurry-text</span> &#123;</span><br><span class="line">   <span class="attribute">color</span>: transparent;</span><br><span class="line">   <span class="attribute">text-shadow</span>: <span class="number">0</span> <span class="number">0</span> <span class="number">5px</span> <span class="built_in">rgba</span>(<span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span>,<span class="number">0.5</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></div>
@@ -132,7 +132,7 @@
   </entry>
   <entry>
     <title>CSS中可继承的属性</title>
-    <url>/blog/2020/02/28/CSS/CSS%E4%B8%AD%E5%8F%AF%E7%BB%A7%E6%89%BF%E7%9A%84%E5%B1%9E%E6%80%A7/</url>
+    <url>/2020/02/28/CSS/CSS%E4%B8%AD%E5%8F%AF%E7%BB%A7%E6%89%BF%E7%9A%84%E5%B1%9E%E6%80%A7/</url>
     <content><![CDATA[<p>css样式表继承指的是，特定的css属性向下传递到后代元素，那么css哪些属性可以继承呢？</p>
 <p><strong>1、字体系列属性</strong></p>
 <ul>
@@ -187,7 +187,7 @@
   </entry>
   <entry>
     <title>CSS中浮动和定位概念区分</title>
-    <url>/blog/2020/02/28/CSS/CSS%E4%B8%AD%E6%B5%AE%E5%8A%A8%E5%92%8C%E5%AE%9A%E4%BD%8D%E6%A6%82%E5%BF%B5%E5%8C%BA%E5%88%86/</url>
+    <url>/2020/02/28/CSS/CSS%E4%B8%AD%E6%B5%AE%E5%8A%A8%E5%92%8C%E5%AE%9A%E4%BD%8D%E6%A6%82%E5%BF%B5%E5%8C%BA%E5%88%86/</url>
     <content><![CDATA[<h2 id="首先明确元素进行布局时的两个状态："><a href="#首先明确元素进行布局时的两个状态：" class="headerlink" title="首先明确元素进行布局时的两个状态："></a>首先明确元素进行布局时的两个状态：</h2><p>​	脱离文档流：该元素不进行占位，其他元素在其下方排列。</p>
 <p>​	脱离文本流：文字是否会在其周围进行环绕布局</p>
 <table>
@@ -230,7 +230,7 @@
   </entry>
   <entry>
     <title>CSS小结</title>
-    <url>/blog/2020/02/28/CSS/CSS%E5%B0%8F%E7%BB%93/</url>
+    <url>/2020/02/28/CSS/CSS%E5%B0%8F%E7%BB%93/</url>
     <content><![CDATA[<h2 id="CSS"><a href="#CSS" class="headerlink" title="CSS"></a>CSS</h2><ul>
 <li><p><input checked="" disabled="" type="checkbox"> 
 盒模型</p>
@@ -352,7 +352,7 @@ BFC清除浮动</p>
   </entry>
   <entry>
     <title>flex布局最后一行列表左对齐的N种方法</title>
-    <url>/blog/2023/01/18/CSS/flex%E5%B8%83%E5%B1%80%E6%9C%80%E5%90%8E%E4%B8%80%E8%A1%8C%E5%88%97%E8%A1%A8%E5%B7%A6%E5%AF%B9%E9%BD%90%E7%9A%84N%E7%A7%8D%E6%96%B9%E6%B3%95/</url>
+    <url>/2023/01/18/CSS/flex%E5%B8%83%E5%B1%80%E6%9C%80%E5%90%8E%E4%B8%80%E8%A1%8C%E5%88%97%E8%A1%A8%E5%B7%A6%E5%AF%B9%E9%BD%90%E7%9A%84N%E7%A7%8D%E6%96%B9%E6%B3%95/</url>
     <content><![CDATA[<blockquote>
 <p>在CSS flex布局中，<code>justify-content</code>属性可以控制列表的水平对齐方式，例如<code>space-between</code>值可以实现两端对齐。但是，如果最后一行的列表的个数不满，则就会出现最后一行没有完全垂直对齐的问题。</p>
 </blockquote>
@@ -473,7 +473,7 @@ BFC清除浮动</p>
   </entry>
   <entry>
     <title>实现移动端Retina屏幕1px边框</title>
-    <url>/blog/2021/11/18/CSS/%E5%AE%9E%E7%8E%B0%E7%A7%BB%E5%8A%A8%E7%AB%AFRetina%E5%B1%8F%E5%B9%951px%E8%BE%B9%E6%A1%86/</url>
+    <url>/2021/11/18/CSS/%E5%AE%9E%E7%8E%B0%E7%A7%BB%E5%8A%A8%E7%AB%AFRetina%E5%B1%8F%E5%B9%951px%E8%BE%B9%E6%A1%86/</url>
     <content><![CDATA[<blockquote>
 <p>前言：在Reina（视网膜）屏幕的手机上，使用CSS设置的1px的边框实际会比视觉稿粗很多，因为不同的手机有不同的像素密度，因此在css中的1px并不等于移动设备的1px。在window对象中有一个<code>devicePixelRatio</code>属性（物理像素 &#x2F; 设备独立像素），他可以反应css中的像素与设备的像素比。</p>
 </blockquote>
@@ -575,7 +575,7 @@ BFC清除浮动</p>
   </entry>
   <entry>
     <title>等高布局的几种实现方式</title>
-    <url>/blog/2021/11/18/CSS/%E7%AD%89%E9%AB%98%E5%B8%83%E5%B1%80/</url>
+    <url>/2021/11/18/CSS/%E7%AD%89%E9%AB%98%E5%B8%83%E5%B1%80/</url>
     <content><![CDATA[<h2 id="table"><a href="#table" class="headerlink" title="table"></a>table</h2><div class="code-container" data-rel="Css"><figure class="iseeu highlight css"><table><tr><td class="code"><pre><span class="line"><span class="selector-class">.container</span> &#123;</span><br><span class="line">	 <span class="attribute">display</span>: table;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="selector-class">.left</span> &#123;</span><br><span class="line">	<span class="attribute">display</span>: table-cell;</span><br><span class="line">  <span class="attribute">width</span>: <span class="number">30%</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></div>
 
 
@@ -603,7 +603,7 @@ BFC清除浮动</p>
   </entry>
   <entry>
     <title>HTML5一览</title>
-    <url>/blog/2020/01/01/HTML/HTML5%E4%B8%80%E8%A7%88/</url>
+    <url>/2020/01/01/HTML/HTML5%E4%B8%80%E8%A7%88/</url>
     <content><![CDATA[<h2 id="HTML"><a href="#HTML" class="headerlink" title="HTML"></a>HTML</h2><ul>
 <li><p><input checked="" disabled="" type="checkbox"> 
 语义化</p>
@@ -767,7 +767,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>Koa2快速上手</title>
-    <url>/blog/2020/02/28/NodeJs/Koa2%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B/</url>
+    <url>/2020/02/28/NodeJs/Koa2%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B/</url>
     <content><![CDATA[<h4 id="检查Node版本"><a href="#检查Node版本" class="headerlink" title="检查Node版本"></a>检查Node版本</h4><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="code"><pre><span class="line">node -v  // =&gt; 大于v7.6</span><br></pre></td></tr></table></figure></div>
 
 <h4 id="安装Koa"><a href="#安装Koa" class="headerlink" title="安装Koa"></a>安装Koa</h4><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="code"><pre><span class="line">npm init </span><br><span class="line">npm install koa</span><br></pre></td></tr></table></figure></div>
@@ -790,7 +790,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>setup中如何使用mapState</title>
-    <url>/blog/2020/02/28/Vue/setup%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8mapState/</url>
+    <url>/2020/02/28/Vue/setup%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8mapState/</url>
     <content><![CDATA[<blockquote>
 <p>vuex提供了mapState、mapMutations…辅助函数，让我们能够方便的映射vuex中的state、getters、mutations以及actions</p>
 </blockquote>
@@ -851,7 +851,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>Vue 前端代码风格指南</title>
-    <url>/blog/2020/02/28/Vue/Vue%20%E5%89%8D%E7%AB%AF%E4%BB%A3%E7%A0%81%E9%A3%8E%E6%A0%BC%E6%8C%87%E5%8D%97/</url>
+    <url>/2020/02/28/Vue/Vue%20%E5%89%8D%E7%AB%AF%E4%BB%A3%E7%A0%81%E9%A3%8E%E6%A0%BC%E6%8C%87%E5%8D%97/</url>
     <content><![CDATA[<h2 id="一、命名规范"><a href="#一、命名规范" class="headerlink" title="一、命名规范"></a><strong>一、命名规范</strong></h2><p>市面上常用的命名规范：</p>
 <ul>
 <li><code>camelCase</code>（小驼峰式命名法 —— 首字母小写）</li>
@@ -1472,7 +1472,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>setup中如何使用mapState</title>
-    <url>/blog/2020/02/28/Vue/vue-cli%E9%85%8D%E7%BD%AE%E5%A4%9A%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F/</url>
+    <url>/2020/02/28/Vue/vue-cli%E9%85%8D%E7%BD%AE%E5%A4%9A%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F/</url>
     <content><![CDATA[<h2 id="开发环境、测试环境、生产环境"><a href="#开发环境、测试环境、生产环境" class="headerlink" title="开发环境、测试环境、生产环境"></a>开发环境、测试环境、生产环境</h2><p>1.开发环境，创建.env.development文件</p>
 <div class="code-container" data-rel="Json"><figure class="iseeu highlight json"><table><tr><td class="code"><pre><span class="line">VUE_APP_BASEURL=<span class="string">&quot;http://192.168.0.136:8088&quot;</span></span><br></pre></td></tr></table></figure></div>
 
@@ -1512,7 +1512,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>diff算法原理解析</title>
-    <url>/blog/2022/11/22/Vue/diff%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90/</url>
+    <url>/2022/11/22/Vue/diff%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90/</url>
     <content><![CDATA[<blockquote>
 <p>前言: <strong>diff算法</strong>可以看作是一种对比算法，对比的对象是<strong>新旧虚拟Dom</strong>。顾名思义，<strong>diff算法</strong>可以找到<strong>新旧虚拟Dom</strong>之间的差异，但<strong>diff算法</strong>中其实并不是只有对比<strong>虚拟DOM</strong>，还有根据对比后的结果更新<strong>真实Dom</strong></p>
 </blockquote>
@@ -1579,7 +1579,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>vue3实现遮罩层外部禁止页面滚动，内部可滚动</title>
-    <url>/blog/2020/02/28/Vue/vue3%E5%AE%9E%E7%8E%B0%E9%81%AE%E7%BD%A9%E5%B1%82%E5%A4%96%E9%83%A8%E7%A6%81%E6%AD%A2%E9%A1%B5%E9%9D%A2%E6%BB%9A%E5%8A%A8%EF%BC%8C%E5%86%85%E9%83%A8%E5%8F%AF%E6%BB%9A%E5%8A%A8/</url>
+    <url>/2020/02/28/Vue/vue3%E5%AE%9E%E7%8E%B0%E9%81%AE%E7%BD%A9%E5%B1%82%E5%A4%96%E9%83%A8%E7%A6%81%E6%AD%A2%E9%A1%B5%E9%9D%A2%E6%BB%9A%E5%8A%A8%EF%BC%8C%E5%86%85%E9%83%A8%E5%8F%AF%E6%BB%9A%E5%8A%A8/</url>
     <content><![CDATA[<blockquote>
 <p>方法一：直接在遮罩层添加 <code>@touchmove.prevent</code> ，就可以实现禁止页面滚动，但是同时遮罩层内部也无法滚动了，适用于内部不需滚动的场景。</p>
 </blockquote>
@@ -1602,7 +1602,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>EvenLoop队列中的执行顺序</title>
-    <url>/blog/2023/03/28/Javascript/EvenLoop%E9%98%9F%E5%88%97%E4%B8%AD%E7%9A%84%E6%89%A7%E8%A1%8C%E9%A1%BA%E5%BA%8F/</url>
+    <url>/2023/03/28/Javascript/EvenLoop%E9%98%9F%E5%88%97%E4%B8%AD%E7%9A%84%E6%89%A7%E8%A1%8C%E9%A1%BA%E5%BA%8F/</url>
     <content><![CDATA[<blockquote>
 <p>前言：谈谈<code>promise.resove</code>,<code>setTimeout</code>,<code>setImmediate</code>,<code>process.nextTick</code>在EvenLoop队列中的执行顺序</p>
 </blockquote>
@@ -1654,7 +1654,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>实现一个简单的vue</title>
-    <url>/blog/2022/10/28/Vue/%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84vue/</url>
+    <url>/2022/10/28/Vue/%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84vue/</url>
     <content><![CDATA[<p>首先我们创建一个<code>index.html</code>文件，引入自定义的<code>my-vue.js</code>，然后实例化对象，并传人对象参数</p>
 <div class="code-container" data-rel="Html"><figure class="iseeu highlight html"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line"><span class="tag">&lt;<span class="name">div</span> <span class="attr">id</span>=<span class="string">&quot;app&quot;</span>&gt;</span></span><br><span class="line">  <span class="tag">&lt;<span class="name">h1</span>&gt;</span>&#123;&#123; str &#125;&#125;<span class="tag">&lt;/<span class="name">h1</span>&gt;</span></span><br><span class="line">  <span class="tag">&lt;<span class="name">h2</span>&gt;</span>&#123;&#123; name &#125;&#125;<span class="tag">&lt;/<span class="name">h2</span>&gt;</span></span><br><span class="line">  <span class="tag">&lt;<span class="name">input</span> <span class="attr">type</span>=<span class="string">&quot;text&quot;</span> <span class="attr">v-model</span>=<span class="string">&quot;name&quot;</span>&gt;</span></span><br><span class="line">  <span class="tag">&lt;<span class="name">button</span> @<span class="attr">click</span>=<span class="string">&quot;handleClick&quot;</span>&gt;</span>按钮<span class="tag">&lt;/<span class="name">button</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">div</span>&gt;</span></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">src</span>=<span class="string">&quot;./my-vue.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">script</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">  <span class="keyword">new</span> <span class="title class_">Vue</span>(&#123;</span></span><br><span class="line"><span class="language-javascript">    <span class="attr">el</span>: <span class="string">&#x27;#app&#x27;</span>,</span></span><br><span class="line"><span class="language-javascript">    <span class="attr">data</span>: &#123;</span></span><br><span class="line"><span class="language-javascript">      <span class="attr">str</span>: <span class="string">&#x27;你好🎉&#x27;</span>,</span></span><br><span class="line"><span class="language-javascript">      <span class="attr">name</span>: <span class="string">&#x27;jiangwen&#x27;</span></span></span><br><span class="line"><span class="language-javascript">    &#125;,</span></span><br><span class="line"><span class="language-javascript">    <span class="attr">methods</span>:&#123;</span></span><br><span class="line"><span class="language-javascript">      <span class="title function_">handleClick</span>(<span class="params">e</span>)&#123;</span></span><br><span class="line"><span class="language-javascript">        <span class="variable language_">this</span>.<span class="property">str</span> = <span class="string">&#x27;hello👋&#x27;</span></span></span><br><span class="line"><span class="language-javascript">        <span class="variable language_">console</span>.<span class="title function_">log</span>(<span class="variable language_">this</span>.<span class="property">str</span>, <span class="variable language_">this</span>.<span class="property">$data</span>.<span class="property">str</span>);</span></span><br><span class="line"><span class="language-javascript">      &#125;</span></span><br><span class="line"><span class="language-javascript">    &#125;</span></span><br><span class="line"><span class="language-javascript">  &#125;)</span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure></div>
 
@@ -1683,7 +1683,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>提升幸福度的JS小技巧</title>
-    <url>/blog/2020/02/28/Javascript/JS%E5%A5%87%E6%B7%AB%E6%8A%80%E5%B7%A7/</url>
+    <url>/2020/02/28/Javascript/JS%E5%A5%87%E6%B7%AB%E6%8A%80%E5%B7%A7/</url>
     <content><![CDATA[<h2 id="1、类型强制转换"><a href="#1、类型强制转换" class="headerlink" title="1、类型强制转换"></a>1、类型强制转换</h2><h3 id="1-1-string强制转换为数字"><a href="#1-1-string强制转换为数字" class="headerlink" title="1.1 string强制转换为数字"></a><strong>1.1 string强制转换为数字</strong></h3><p>可以用 <code>*1</code>来转化为数字(实际上是调用 <code>.valueOf</code>方法)</p>
 <p>然后使用 <code>Number.isNaN</code>来判断是否为 <code>NaN</code>，或者使用 <code>a!==a</code> 来判断是否为 <code>NaN</code>，因为 <code>NaN!==NaN</code></p>
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="code"><pre><span class="line">&#x27;32&#x27; * 1            // 32</span><br><span class="line">&#x27;ds&#x27; * 1            // NaN</span><br><span class="line">null * 1            // 0</span><br><span class="line">undefined * 1    // NaN</span><br><span class="line">1  * &#123; valueOf: ()=&gt;&#x27;3&#x27; &#125;        // 3</span><br></pre></td></tr></table></figure></div>
@@ -1818,7 +1818,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>数据更新但视图不刷新的解决方法</title>
-    <url>/blog/2020/02/28/Vue/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0%E4%BD%86%E8%A7%86%E5%9B%BE%E4%B8%8D%E5%88%B7%E6%96%B0%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</url>
+    <url>/2020/02/28/Vue/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0%E4%BD%86%E8%A7%86%E5%9B%BE%E4%B8%8D%E5%88%B7%E6%96%B0%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</url>
     <content><![CDATA[<blockquote>
 <p>前言: 在开发中我们处理数据时会遇到数据更新了,但视图并没有更新的情况。</p>
 </blockquote>
@@ -1863,7 +1863,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>常用js方法封装</title>
-    <url>/blog/2020/02/28/Javascript/JS%E5%B7%A5%E5%85%B7%E5%87%BD%E6%95%B0%E5%88%86%E4%BA%AB/</url>
+    <url>/2020/02/28/Javascript/JS%E5%B7%A5%E5%85%B7%E5%87%BD%E6%95%B0%E5%88%86%E4%BA%AB/</url>
     <content><![CDATA[<h3 id="截取指定字节数的字符串"><a href="#截取指定字节数的字符串" class="headerlink" title="截取指定字节数的字符串"></a>截取指定字节数的字符串</h3><div class="code-container" data-rel="Javascript"><figure class="iseeu highlight javascript"><table><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * 截取指定字节的字符串</span></span><br><span class="line"><span class="comment"> * <span class="doctag">@param</span> str 要截取的字符穿</span></span><br><span class="line"><span class="comment"> * <span class="doctag">@param</span> len 要截取的长度，根据字节计算</span></span><br><span class="line"><span class="comment"> * <span class="doctag">@param</span> suffix 截取前len个后，其余的字符的替换字符，一般用“…”</span></span><br><span class="line"><span class="comment"> * <span class="doctag">@returns</span> &#123;<span class="type">*</span>&#125;</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="keyword">function</span> <span class="title function_">cutString</span>(<span class="params">str, len, suffix</span>) &#123;</span><br><span class="line">  <span class="keyword">if</span> (!str) <span class="keyword">return</span> <span class="string">&quot;&quot;</span>;</span><br><span class="line">  <span class="keyword">if</span> (len &lt;= <span class="number">0</span>) <span class="keyword">return</span> <span class="string">&quot;&quot;</span>;</span><br><span class="line">  <span class="keyword">if</span> (!suffix) suffix = <span class="string">&quot;&quot;</span>;</span><br><span class="line">  <span class="keyword">var</span> templen = <span class="number">0</span>;</span><br><span class="line">  <span class="keyword">for</span> (<span class="keyword">var</span> i = <span class="number">0</span>; i &lt; str.<span class="property">length</span>; i++) &#123;</span><br><span class="line">    <span class="keyword">if</span> (str.<span class="title function_">charCodeAt</span>(i) &gt; <span class="number">255</span>) &#123;</span><br><span class="line">      templen += <span class="number">2</span>;</span><br><span class="line">    &#125; <span class="keyword">else</span> &#123;</span><br><span class="line">      templen++</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">if</span> (templen == len) &#123;</span><br><span class="line">      <span class="keyword">return</span> str.<span class="title function_">substring</span>(<span class="number">0</span>, i + <span class="number">1</span>) + suffix;</span><br><span class="line">    &#125; <span class="keyword">else</span> <span class="keyword">if</span> (templen &gt; len) &#123;</span><br><span class="line">      <span class="keyword">return</span> str.<span class="title function_">substring</span>(<span class="number">0</span>, i) + suffix;</span><br><span class="line">    &#125;</span><br><span class="line">  &#125;</span><br><span class="line">  <span class="keyword">return</span> str;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
 
 
@@ -1921,7 +1921,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>JavaScript数据类型</title>
-    <url>/blog/2020/02/28/Javascript/JavaScript%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/</url>
+    <url>/2020/02/28/Javascript/JavaScript%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/</url>
     <content><![CDATA[<h2 id="JavaScript的数据类型"><a href="#JavaScript的数据类型" class="headerlink" title="JavaScript的数据类型"></a>JavaScript的数据类型</h2><blockquote>
 <p>按照类型来分有<strong>基本数据类型</strong>和<strong>引用数据类型</strong></p>
 </blockquote>
@@ -2067,7 +2067,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>Javascript原型链</title>
-    <url>/blog/2020/02/28/Javascript/Javascript%E5%8E%9F%E5%9E%8B%E9%93%BE/</url>
+    <url>/2020/02/28/Javascript/Javascript%E5%8E%9F%E5%9E%8B%E9%93%BE/</url>
     <content><![CDATA[<blockquote>
 <p>直接上图！额(⊙o⊙)…，有点乱！不着急，让我们一步步来理解</p>
 </blockquote>
@@ -2122,7 +2122,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>关于apply,call,bind理解</title>
-    <url>/blog/2020/02/28/Javascript/%E5%85%B3%E4%BA%8Eapply,call,bind%E7%90%86%E8%A7%A3/</url>
+    <url>/2020/02/28/Javascript/%E5%85%B3%E4%BA%8Eapply,call,bind%E7%90%86%E8%A7%A3/</url>
     <content><![CDATA[<h2 id="前言："><a href="#前言：" class="headerlink" title="前言："></a>前言：</h2><p>首先明确一个基本概念：函数存在「定义时上下文」和「运行时上下文」以及「上下文是可以改变的」这样的概念。</p>
 <div class="code-container" data-rel="Javascript"><figure class="iseeu highlight javascript"><table><tr><td class="code"><pre><span class="line"> <span class="comment">// 定义一个A对象</span></span><br><span class="line"><span class="keyword">let</span> A = &#123;</span><br><span class="line">    <span class="attr">color</span>: <span class="string">&#x27;white&#x27;</span>,</span><br><span class="line">    <span class="title function_">say</span>(<span class="params">e1,e2</span>) &#123;</span><br><span class="line">        <span class="variable language_">console</span>.<span class="title function_">log</span>(e1 + <span class="string">&#x27; and &#x27;</span> + e2   + <span class="string">&#x27; is &#x27;</span>+ <span class="variable language_">this</span>.<span class="property">color</span>)</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 定义一个B对象</span></span><br><span class="line"><span class="keyword">let</span> B = &#123;</span><br><span class="line">    <span class="attr">color</span>: <span class="string">&#x27;black&#x27;</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// B对象需要用到A对象的方法或属性</span></span><br><span class="line">A.<span class="property">say</span>.<span class="title function_">call</span>(B,<span class="string">&#x27;hair&#x27;</span>,<span class="string">&#x27;eyes&#x27;</span>)  <span class="comment">// =&gt;hair and eyes is black</span></span><br><span class="line">A.<span class="property">say</span>.<span class="title function_">apply</span>(B,[<span class="string">&#x27;hair&#x27;</span>,<span class="string">&#x27;eyes&#x27;</span>])  <span class="comment">// =&gt;hair and eyes is black</span></span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
 
@@ -2163,7 +2163,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>对象的继承</title>
-    <url>/blog/2023/03/12/Javascript/%E5%AF%B9%E8%B1%A1%E7%9A%84%E7%BB%A7%E6%89%BF/</url>
+    <url>/2023/03/12/Javascript/%E5%AF%B9%E8%B1%A1%E7%9A%84%E7%BB%A7%E6%89%BF/</url>
     <content><![CDATA[<blockquote>
 <p>在Javascript中实现继承主要是依靠原型链来实现的;其基本思想是通过原型实现一个引用类型继承另一个引用类型的属性和方法。</p>
 </blockquote>
@@ -2225,7 +2225,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>常用正则</title>
-    <url>/blog/2023/03/12/Javascript/%E5%B8%B8%E7%94%A8%E6%AD%A3%E5%88%99/</url>
+    <url>/2023/03/12/Javascript/%E5%B8%B8%E7%94%A8%E6%AD%A3%E5%88%99/</url>
     <content><![CDATA[<div class="code-container" data-rel="Javascript"><figure class="iseeu highlight javascript"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 匹配邮箱</span></span><br><span class="line"><span class="keyword">let</span> reg = /^([a-zA-Z]|[<span class="number">0</span>-<span class="number">9</span>])(\w|\-)+@[a-zA-<span class="variable constant_">Z0</span>-<span class="number">9</span>]+\.([a-zA-Z]&#123;<span class="number">2</span>,<span class="number">4</span>&#125;)$</span><br><span class="line"></span><br><span class="line"><span class="comment">// (新)匹配手机号</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/^1[0-9]&#123;10&#125;$/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// (旧)匹配手机号</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/^1(3|4|5|7|8)[0-9]&#123;9&#125;$/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配8-16位数字和字母密码的正则表达式</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/^(?![0-9]+$)(?![a-zA-Z]+$)[0-9A-Za-z]&#123;8,16&#125;$/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配国内电话号码 0510-4305211</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/\d&#123;3&#125;-\d&#123;8&#125;|\d&#123;4&#125;-\d&#123;7&#125;/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配身份证号码</span></span><br><span class="line"><span class="keyword">let</span> reg=<span class="regexp">/(^\d&#123;15&#125;$)|(^\d&#123;18&#125;$)|(^\d&#123;17&#125;(\d|X|x)$)/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配腾讯QQ号</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/[1-9][0-9]&#123;4,&#125;/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配ip地址</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/\d+\.\d+\.\d+\.\d+/</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 匹配中文</span></span><br><span class="line"><span class="keyword">let</span> reg = <span class="regexp">/^[\u4e00-\u9fa5]*$/</span>;</span><br></pre></td></tr></table></figure></div>
 ]]></content>
       <categories>
@@ -2237,7 +2237,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>模块化开发</title>
-    <url>/blog/2020/02/28/Javascript/%E6%A8%A1%E5%9D%97%E5%8C%96%E5%BC%80%E5%8F%91/</url>
+    <url>/2020/02/28/Javascript/%E6%A8%A1%E5%9D%97%E5%8C%96%E5%BC%80%E5%8F%91/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><blockquote>
 <p>ES6之前，Javascript并没有模块体系。但在实际开发中，我们需要模块化编程的开发提高效率和维护性，于是产生了几类模块化的标准</p>
 </blockquote>
@@ -2357,7 +2357,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>防抖&amp;节流函数</title>
-    <url>/blog/2020/09/18/Javascript/%E9%98%B2%E6%8A%96&amp;%E8%8A%82%E6%B5%81/</url>
+    <url>/2020/09/18/Javascript/%E9%98%B2%E6%8A%96&amp;%E8%8A%82%E6%B5%81/</url>
     <content><![CDATA[<h2 id="防抖函数"><a href="#防抖函数" class="headerlink" title="防抖函数"></a>防抖函数</h2><blockquote>
 <p>理解为电梯开门，有人进入重置一次关门时间，直到最后没人进入时，才执行关门<br>即: 在一段时间内只执行最后一次动作，重置清除之前执行的动作</p>
 </blockquote>
@@ -2386,7 +2386,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>面向对象的程序设计</title>
-    <url>/blog/2020/02/28/Javascript/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%9A%84%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/</url>
+    <url>/2020/02/28/Javascript/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%9A%84%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/</url>
     <content><![CDATA[<h2 id="什么是对象"><a href="#什么是对象" class="headerlink" title="什么是对象?"></a>什么是对象?</h2><p>无序属性的集合， 其属性可以包含基本值、 对象或者函数（没对象的小盆友赶紧开始搞对象！）</p>
 <h3 id="对象的属性类型"><a href="#对象的属性类型" class="headerlink" title="对象的属性类型"></a>对象的属性类型</h3><blockquote>
 <p>ECMA-262定义了一些为实现JavaScript引擎用的属性，因此不能直接访问，为了表示其是特殊的内部值，把他们放在两对儿方括号中。例如[[[Enumerable]]。对象的属性分为数据属性和访问器属性</p>
@@ -2552,7 +2552,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>红黑树</title>
-    <url>/blog/2020/02/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/%E7%BA%A2%E9%BB%91%E6%A0%91/</url>
+    <url>/2020/02/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/%E7%BA%A2%E9%BB%91%E6%A0%91/</url>
     <content><![CDATA[<h5 id="二叉查找树（BST）具备什么特性呢？"><a href="#二叉查找树（BST）具备什么特性呢？" class="headerlink" title="二叉查找树（BST）具备什么特性呢？"></a>二叉查找树（BST）具备什么特性呢？</h5><p>1.左子树上所有结点的值均小于或等于它的根结点的值。</p>
 <p>2.右子树上所有结点的值均大于或等于它的根结点的值。</p>
 <p>3.左、右子树也分别为二叉排序树。</p>
@@ -2583,7 +2583,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>经典排序算法</title>
-    <url>/blog/2020/02/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/%E7%BB%8F%E5%85%B8%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95/</url>
+    <url>/2020/02/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/%E7%BB%8F%E5%85%B8%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95/</url>
     <content><![CDATA[<h2 id="名词解释"><a href="#名词解释" class="headerlink" title="名词解释"></a>名词解释</h2><hr>
 <ul>
 <li><p><strong>时间复杂度：</strong>一个算法执行所耗费的时间</p>
@@ -2821,7 +2821,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>10万级数据渲染优化方案</title>
-    <url>/blog/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/10%E4%B8%87%E7%BA%A7%E6%95%B0%E6%8D%AE%E6%B8%B2%E6%9F%93%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88/</url>
+    <url>/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/10%E4%B8%87%E7%BA%A7%E6%95%B0%E6%8D%AE%E6%B8%B2%E6%9F%93%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88/</url>
     <content><![CDATA[<p>假设我们需要在页面上加载获取到的10万条数据📊，在不采取优化方案的情况下它的耗时为 482 ms</p>
 <div class="code-container" data-rel="Html"><figure class="iseeu highlight html"><table><tr><td class="code"><pre><span class="line"> <span class="tag">&lt;<span class="name">div</span> <span class="attr">id</span>=<span class="string">&quot;container&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">div</span>&gt;</span></span><br><span class="line"></span><br><span class="line"> <span class="tag">&lt;<span class="name">script</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">      <span class="keyword">const</span> container = <span class="variable language_">document</span>.<span class="title function_">getElementById</span>(<span class="string">&#x27;container&#x27;</span>)</span></span><br><span class="line"><span class="language-javascript">      <span class="keyword">const</span> <span class="title function_">getList</span> = (<span class="params"></span>) =&gt; &#123;</span></span><br><span class="line"><span class="language-javascript">          <span class="keyword">return</span> <span class="keyword">new</span> <span class="title class_">Promise</span>(<span class="function">(<span class="params">resolve, reject</span>) =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">              <span class="built_in">setTimeout</span>(<span class="function">() =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">                  <span class="title function_">resolve</span>()</span></span><br><span class="line"><span class="language-javascript">              &#125;, <span class="number">200</span>);</span></span><br><span class="line"><span class="language-javascript">          &#125;).<span class="title function_">then</span>(<span class="function">() =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">              <span class="keyword">let</span> arr = []</span></span><br><span class="line"><span class="language-javascript">              <span class="keyword">for</span> (<span class="keyword">let</span> i = <span class="number">0</span>; i &lt; <span class="number">100000</span>; i++) &#123;</span></span><br><span class="line"><span class="language-javascript">                  arr[i] = &#123; <span class="attr">id</span>: i, <span class="attr">text</span>: i &#125;</span></span><br><span class="line"><span class="language-javascript">              &#125;</span></span><br><span class="line"><span class="language-javascript">              <span class="keyword">return</span> arr</span></span><br><span class="line"><span class="language-javascript">          &#125;)</span></span><br><span class="line"><span class="language-javascript">      &#125;</span></span><br><span class="line"><span class="language-javascript">      <span class="comment">// 不优化情况：</span></span></span><br><span class="line"><span class="language-javascript">      <span class="keyword">const</span> <span class="title function_">renderList</span> = (<span class="params"></span>) =&gt; &#123;</span></span><br><span class="line"><span class="language-javascript">          <span class="title function_">getList</span>().<span class="title function_">then</span>(<span class="function"><span class="params">res</span> =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">              <span class="variable language_">console</span>.<span class="title function_">time</span>(<span class="string">&#x27;不优化&#x27;</span>)</span></span><br><span class="line"><span class="language-javascript">              res.<span class="title function_">forEach</span>(<span class="function"><span class="params">item</span> =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">                  <span class="keyword">const</span> div = <span class="variable language_">document</span>.<span class="title function_">createElement</span>(<span class="string">&#x27;div&#x27;</span>)</span></span><br><span class="line"><span class="language-javascript">                  div.<span class="property">innerHTML</span> = <span class="string">`&lt;span&gt;<span class="subst">$&#123;item.text&#125;</span>&lt;/span&gt;`</span></span></span><br><span class="line"><span class="language-javascript">                  container.<span class="title function_">appendChild</span>(div)</span></span><br><span class="line"><span class="language-javascript">              &#125;);</span></span><br><span class="line"><span class="language-javascript">              <span class="variable language_">console</span>.<span class="title function_">timeEnd</span>(<span class="string">&#x27;不优化&#x27;</span>)</span></span><br><span class="line"><span class="language-javascript">          &#125;)</span></span><br><span class="line"><span class="language-javascript">      &#125;</span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure></div>
 
@@ -2842,7 +2842,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>HTTP报文结构分析</title>
-    <url>/blog/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/HTTP%E6%8A%A5%E6%96%87%E7%BB%93%E6%9E%84%E5%88%86%E6%9E%90/</url>
+    <url>/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/HTTP%E6%8A%A5%E6%96%87%E7%BB%93%E6%9E%84%E5%88%86%E6%9E%90/</url>
     <content><![CDATA[<h2 id="请求报文"><a href="#请求报文" class="headerlink" title="请求报文"></a>请求报文</h2><p>HTTP请求报文由请求行、请求头、空行和请求内容4个部分构成</p>
 <p><img  
                      lazyload
@@ -2902,7 +2902,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>Hexo入坑指南</title>
-    <url>/blog/2022/09/28/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/Hexo%E5%85%A5%E5%9D%91%E6%8C%87%E5%8D%97/</url>
+    <url>/2022/09/28/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/Hexo%E5%85%A5%E5%9D%91%E6%8C%87%E5%8D%97/</url>
     <content><![CDATA[<p>Welcome to <a class="link"   href="https://hexo.io/" >Hexo<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>! This is your very first post. Check <a class="link"   href="https://hexo.io/docs/" >documentation<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a> for more info. If you get any problems when using Hexo, you can find the answer in <a class="link"   href="https://hexo.io/docs/troubleshooting.html" >troubleshooting<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a> or you can ask me on <a class="link"   href="https://github.com/hexojs/hexo/issues" >GitHub<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>.</p>
 <h2 id="快速开始111"><a href="#快速开始111" class="headerlink" title="快速开始111"></a>快速开始111</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure></div>
 
@@ -3010,7 +3010,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>URL的输入到浏览器解析</title>
-    <url>/blog/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/URL%E7%9A%84%E8%BE%93%E5%85%A5%E5%88%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E8%A7%A3%E6%9E%90/</url>
+    <url>/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/URL%E7%9A%84%E8%BE%93%E5%85%A5%E5%88%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E8%A7%A3%E6%9E%90/</url>
     <content><![CDATA[<p>URL的输入到浏览器解析，一般分为以下几个步骤：</p>
 <ul>
 <li>DNS解析</li>
@@ -3143,7 +3143,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>vue项目优化经验总结</title>
-    <url>/blog/2022/04/16/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/vue%E9%A1%B9%E7%9B%AE%E4%BC%98%E5%8C%96%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/</url>
+    <url>/2022/04/16/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/vue%E9%A1%B9%E7%9B%AE%E4%BC%98%E5%8C%96%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/</url>
     <content><![CDATA[<blockquote>
 <p>前言：首先可以通过安装 <code>npm i webpack-bundle-analyzer</code>插件，在webpack中引入并配置后，执行<code>npm run build</code>打包构建后，浏览器会自动打开分析结果	</p>
 </blockquote>
@@ -3214,7 +3214,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>使用 Vercel 的无服务器函数</title>
-    <url>/blog/2020/02/28/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E4%BD%BF%E7%94%A8%20Vercel%20%E7%9A%84%E6%97%A0%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%87%BD%E6%95%B0/</url>
+    <url>/2020/02/28/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E4%BD%BF%E7%94%A8%20Vercel%20%E7%9A%84%E6%97%A0%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%87%BD%E6%95%B0/</url>
     <content><![CDATA[<p>前言：使用 Vercel，您可以部署无服务器函数，这是使用 NodeJS 等后端语言编写的代码片段，它们接受 HTTP 请求并提供响应。</p>
 <p>您可以使用无服务器函数来处理用户身份验证、表单提交、数据库查询、自定义 Slack 命令等。</p>
 <p>在本文中，我们将使用 NodeJS 创建一个简单的无服务器函数，然后将其部署在 Vercel 中。</p>
@@ -3282,7 +3282,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>前端学习路线</title>
-    <url>/blog/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%89%8D%E7%AB%AF%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</url>
+    <url>/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%89%8D%E7%AB%AF%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</url>
     <content><![CDATA[<p>前端发展越来越快，每天都有数不胜数的技术发布。</p>
 <p>想要入门前端却没有一条较为理想的路径？</p>
 <p>在这个世界里兜兜转转了很久还是感觉在外围搬砖？</p>
@@ -3485,7 +3485,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>前端的自我修养</title>
-    <url>/blog/2023/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%89%8D%E7%AB%AF%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%AE%E5%85%BB/</url>
+    <url>/2023/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%89%8D%E7%AB%AF%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%AE%E5%85%BB/</url>
     <content><![CDATA[<h2 id="CSS部分"><a href="#CSS部分" class="headerlink" title="CSS部分"></a>CSS部分</h2><h6 id="问：css盒模型是什么？"><a href="#问：css盒模型是什么？" class="headerlink" title="问：css盒模型是什么？"></a>问：css盒模型是什么？</h6><p>答： 在html中所有的元素都可以看成一个盒子，盒子由外边距<code>margin</code>、内边距<code>padding</code>、边框<code>border</code>、内容<code>content</code>四部分构成；盒子的类型分为两种：</p>
 <ul>
 <li><p>标准盒模型：<code>margin border + padding + content</code></p>
@@ -3949,7 +3949,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>动态切换elementui主题</title>
-    <url>/blog/2021/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2elementui%E4%B8%BB%E9%A2%98/</url>
+    <url>/2021/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2elementui%E4%B8%BB%E9%A2%98/</url>
     <content><![CDATA[<h4 id="准备自定义的主题"><a href="#准备自定义的主题" class="headerlink" title="准备自定义的主题"></a>准备自定义的主题</h4><blockquote>
 <p>在<a class="link"   href="https://element.eleme.cn/#/zh-CN/theme" >element ui<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>官网主题页下载自定义后的主题，多套主题存放本地，两者有不同的命名空间，如写两套主题，一套叫 <code>theme-dark</code>，一套叫 <code>theme-light</code> ，主题都在它的 <code>.theme-dark</code>或<code>.theme-light</code> 的命名空间下</p>
 </blockquote>
@@ -3992,7 +3992,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>后台管理系统的权限控制与管理</title>
-    <url>/blog/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6%E4%B8%8E%E7%AE%A1%E7%90%86/</url>
+    <url>/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6%E4%B8%8E%E7%AE%A1%E7%90%86/</url>
     <content><![CDATA[<blockquote>
 <p>前言: 前端权限的控制本质上来说， 就是控制端的<strong>视图层的展示</strong>和前端所发送的<strong>请求</strong>。但是只有前端权限控制没有后端权限控制是万万不可的。 前端权限控制只可以说是达到锦上添花的效果。</p>
 </blockquote>
@@ -4075,7 +4075,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>大前端学习资源</title>
-    <url>/blog/2020/01/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%A4%A7%E5%89%8D%E7%AB%AF%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/</url>
+    <url>/2020/01/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%A4%A7%E5%89%8D%E7%AB%AF%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/</url>
     <content><![CDATA[<p>vue.js高仿饿了么（1-13章全）<br>链接：<a class="link"   href="https://pan.baidu.com/s/1qYSiYXluA1AlEV0EskxWZw" >https://pan.baidu.com/s/1qYSiYXluA1AlEV0EskxWZw<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a><br>提取码：25z9</p>
 <p>Vue.js 2.5 + cube-ui 重构饿了么 App<br>链接：<a class="link"   href="https://pan.baidu.com/s/1UZyLkzYMvhUhhX3GH5ITvA" >https://pan.baidu.com/s/1UZyLkzYMvhUhhX3GH5ITvA<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a><br>提取码：bx53</p>
 <p>Vue2.0 + Node.js + MongoDB全栈打造商城系统<br>链接：<a class="link"   href="https://pan.baidu.com/s/1EmAvM3kryVQa3mQkwSY_Aw" >https://pan.baidu.com/s/1EmAvM3kryVQa3mQkwSY_Aw<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a><br>提取码：3fqt</p>
@@ -4128,7 +4128,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>开启gzip压缩</title>
-    <url>/blog/2022/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%BC%80%E5%90%AFgzip%E5%8E%8B%E7%BC%A9/</url>
+    <url>/2022/03/06/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E5%BC%80%E5%90%AFgzip%E5%8E%8B%E7%BC%A9/</url>
     <content><![CDATA[<ol>
 <li><p>首先安装插件 <code>npm i compression-webpack-plugin@10.0.0 </code></p>
 </li>
@@ -4159,7 +4159,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>移动常见兼容问题</title>
-    <url>/blog/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E7%A7%BB%E5%8A%A8%E5%B8%B8%E8%A7%81%E5%85%BC%E5%AE%B9%E9%97%AE%E9%A2%98/</url>
+    <url>/2021/11/18/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E7%A7%BB%E5%8A%A8%E5%B8%B8%E8%A7%81%E5%85%BC%E5%AE%B9%E9%97%AE%E9%A2%98/</url>
     <content><![CDATA[]]></content>
       <categories>
         <category>CSS</category>
@@ -4171,7 +4171,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>跨域问题</title>
-    <url>/blog/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98/</url>
+    <url>/2021/01/01/%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0/%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98/</url>
     <content><![CDATA[<h2 id="1-什么是跨域"><a href="#1-什么是跨域" class="headerlink" title="1. 什么是跨域"></a>1. 什么是跨域</h2><p>跨域是指一个域下的文档或脚本试图去请求另一个域下的资源，由浏览器<strong>同源策略</strong>限制导致的一类请求场景</p>
 <h3 id="1-1-什么是浏览器同源策略"><a href="#1-1-什么是浏览器同源策略" class="headerlink" title="1.1 什么是浏览器同源策略"></a>1.1 什么是浏览器同源策略</h3><p>同源策略&#x2F;SOP（Same origin policy）是一种约定，由Netscape公司1995年引入浏览器，它是浏览器最核心也最基本的安全功能，如果缺少了同源策略，浏览器很容易受到XSS、CSFR等攻击。所谓同源是指**”协议+域名+端口”**三者相同，即便两个不同的域名指向同一个ip地址，也非同源。</p>
 <p>同源策略限制以下几种行为：</p>
@@ -4382,7 +4382,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>满纸荒唐言</title>
-    <url>/blog/2023/03/06/%E7%94%9F%E6%B4%BB%E9%9A%8F%E8%AE%B0/%E6%BB%A1%E7%BA%B8%E8%8D%92%E5%94%90%E8%A8%80/</url>
+    <url>/2023/03/06/%E7%94%9F%E6%B4%BB%E9%9A%8F%E8%AE%B0/%E6%BB%A1%E7%BA%B8%E8%8D%92%E5%94%90%E8%A8%80/</url>
     <content><![CDATA[<h2 id="阅读书单"><a href="#阅读书单" class="headerlink" title="阅读书单"></a>阅读书单</h2><div class="tabs" id="tab-recommend"><ul class="nav-tabs"><li class="tab active"><a class="#recommend-1">人文社科类</a></li><li class="tab"><a class="#recommend-2">技术类</a></li></ul><div class="tab-content"><div class="tab-pane active" id="recommend-1"><ul>
 <li><input checked="" disabled="" type="checkbox"> 《1984》</li>
 <li><input checked="" disabled="" type="checkbox"> 《乌合之众》</li>
@@ -4596,7 +4596,7 @@ input和textarea的区别</p>
   </entry>
   <entry>
     <title>Typescript学习笔记</title>
-    <url>/blog/2020/01/01/Javascript/Typescript%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E5%88%9D%E8%AF%86TS%E5%92%8C%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</url>
+    <url>/2020/01/01/Javascript/Typescript%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E5%88%9D%E8%AF%86TS%E5%92%8C%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</url>
     <content><![CDATA[<blockquote>
 <p>TypeScript是一种由微软开发的开源编程语言,它是JavaScript的一个超集,具有以下特性：</p>
 </blockquote>

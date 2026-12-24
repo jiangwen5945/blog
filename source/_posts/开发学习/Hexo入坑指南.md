@@ -3,7 +3,6 @@ title: Hexo入坑指南
 tags: [Hexo]
 categories: Hexo
 sticky: 9
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/0.webp'
 excerpt: This is the excerpt of the post
 date: 2022-09-28 11:45:00
 ---

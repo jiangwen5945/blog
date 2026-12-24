@@ -1,7 +1,6 @@
 ---
 title: CSS中浮动和定位概念区分 
 excerpt: false
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 tags: [css]
 categories: [CSS]
 date: 2020-02-28 12:15:00

@@ -3,7 +3,6 @@ title: vue项目优化经验总结
 tags: [优化， gzip]
 categories: 开发
 date: 2022-04-16 18:50:24
-thumbnail: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/11.webp
 ---
 
 

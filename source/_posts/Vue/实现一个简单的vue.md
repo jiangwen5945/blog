@@ -1,7 +1,6 @@
 ---
 title: 实现一个简单的vue
 excerpt: false
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 tags: [Vue]
 categories: [Vue]
 date: 2022-10-28 12:15:00

@@ -2,7 +2,6 @@
 title: HTML5一览
 tags: [h5]
 categories: HTML
-thumbnail: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/11.webp
 date: 2020-01-01 18:00:00
 ---
 

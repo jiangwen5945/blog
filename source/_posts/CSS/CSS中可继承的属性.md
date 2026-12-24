@@ -1,7 +1,6 @@
 ---
 title: CSS中可继承的属性
 excerpt: false
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 tags: [css属性继承]
 categories: [CSS]
 date: 2020-02-28 12:15:00

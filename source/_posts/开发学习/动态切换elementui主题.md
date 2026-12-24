@@ -4,7 +4,6 @@ tags: [elementui]
 categories: 开发
 excerpt: false
 date: 2021-03-06 18:50:24
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/2387ae258a104923ad649dbb740b4f8b.webp'
 ---
 
 

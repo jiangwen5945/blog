@@ -4,7 +4,6 @@ tags:
   - Git
 categories:
   - Git
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 excerpt: git从入门到删库
 date: 2022-09-28 11:45:00
 ---

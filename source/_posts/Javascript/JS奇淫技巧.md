@@ -1,7 +1,6 @@
 ---
 title: 提升幸福度的JS小技巧 
 excerpt: false
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 tags: [Javascript]
 categories: [Javascript]
 date: 2020-02-28 12:15:00

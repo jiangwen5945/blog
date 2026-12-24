@@ -1,7 +1,6 @@
 ---
 title: flex布局最后一行列表左对齐的N种方法
 excerpt: false
-thumbnail: 'https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/4.webp'
 tags: [flex]
 categories: [CSS]
 date: 2023-01-18 14:25:00

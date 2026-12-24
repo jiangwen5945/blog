@@ -2,6 +2,9 @@
 ## Docs: https://hexo.io/docs/configuration.html
 ## Source: https://github.com/hexojs/hexo/
 
+# 默认文章封面（未在 front-matter 写 thumbnail 的文章自动使用；写 thumbnail: false 可关闭）
+default_thumbnail: /images/default.webp
+
 # Site
 title: Hexo
 subtitle: ''

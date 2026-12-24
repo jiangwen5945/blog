@@ -131,10 +131,8 @@ home_banner:
   style: static # static or fixed
   # Home banner image
   image: 
-    light: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/light.webp  # light mode
-    # light: /images/mode-light.webp   # light mode
-    dark: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/dark.webp  # dark mode
-    # dark: /images/mode-dark.webp  # dark mode
+    light: /images/mode-light.webp   # light mode
+    dark: /images/mode-dark.webp  # dark mode
   # Home banner title
   title: 文以载道
   # Home banner subtitle
@@ -223,7 +221,6 @@ navbar:
       submenus:
         博主: /about
         说说: /essays
-        相册:  /masonry
         # link: /links
   # Navbar search (local search). Requires hexo-generator-searchdb (npm i hexo-generator-searchdb). See https://github.com/theme-next/hexo-generator-searchdb
   search:
@@ -250,9 +247,6 @@ home:
       说说:
         path: /essays
         icon: fa-regular fa-pen-line
-      相册:  
-        path: /masonry
-        icon: fa-regular fa-image
       书签:
         path: /bookmarks
         icon: fa-regular fa-bookmark
@@ -440,16 +434,8 @@ plugins:
     audios:
     - name: The Promise # audio name
       artist: Secret Garden # audio artist
-      url: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/music/The%20promise.mp3
-      cover: https://jiangwen-blog.oss-cn-fuzhou.aliyuncs.com/images/cover/music.webp
-    - name: Imagine # audio name
-      artist: John Lennon # audio artist
-      url: https://evan.beee.top/music/Imagine%20-%20John%20Lennon.mp3 # audio url
-      cover: https://evan.beee.top/music/covers/Lennon_Imagine_Sleeve_1975.jpg # audio cover
-    - name: Something Just Like This
-      artist: Coldplay
-      url: https://evan.beee.top/music/Something%20Just%20Like%20This%20-%20The%20Chainsmokers%E3%80%81Coldplay.mp3
-      cover: https://evan.beee.top/music/covers/Something_Just_Like_This.png
+      url: https://jiangwen-assets.oss-cn-shenzhen.aliyuncs.com/the-promise.mp3
+      cover: /images/the-promise.jpg
     
   # Mermaid JS. Requires hexo-filter-mermaid-diagrams (npm i hexo-filter-mermaid-diagrams). See https://mermaid.js.org/
   mermaid:

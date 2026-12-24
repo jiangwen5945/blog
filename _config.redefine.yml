@@ -436,6 +436,7 @@ plugins:
       artist: Secret Garden # audio artist
       url: https://jiangwen-assets.oss-cn-shenzhen.aliyuncs.com/the-promise.mp3
       cover: /images/the-promise.jpg
+      lrc: /music/the-promise.lrc
     
   # Mermaid JS. Requires hexo-filter-mermaid-diagrams (npm i hexo-filter-mermaid-diagrams). See https://mermaid.js.org/
   mermaid:
